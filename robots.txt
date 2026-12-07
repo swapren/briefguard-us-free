@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://swapren.github.io/briefguard-us-free/sitemap.xml
